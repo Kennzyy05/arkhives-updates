@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.21.8",
+  "version": "8.21.9",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.8/ARKhives_8.21.8_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.8",
-  "sha256": "6f33eb3379fbda90512527ad94aead7c2f9432cfe963f9b0769e6d25e72a5721",
-  "notes": "ARKhives 8.21.8\n\n- Keeps Tiko's sound on through a shared audio session, unlocked by normal app taps and reused when returning to Daily. Restores interrupted audio when the app returns to the foreground or receives another tap.\n- Preserves all 68 supplied sounds, three sound styles, and 50 animations. Imported bot code remains inside its isolated frame.\n- Makes Tiko slightly smaller and higher, keeping the translucent fade and giving Daily posts more room.\n- Adds reviewer-colored post accents, clearer content labels, smoother answer reveals and flashcard flips, and a brief correct-answer celebration. Respects reduced motion for post effects.\n- Keeps Tiko visible when switching between wide and narrow layouts or moving between Daily and Study. Workspace changes reuse the unlocked sound session.\n- Preserves question banks, all saved explanations, notes, progress, and scheduling. Daily stays ungraded.\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.9/ARKhives_8.21.9_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.9",
+  "sha256": "6525d7a8abd29f4d8f6a5ffb1aa4a4953dcac424f61a082d69d9b9b119102cfc",
+  "notes": "ARKhives 8.21.9\n\n- Gives Daily six coordinated card presentations: image-led questions, text challenges, facts, architect dictums, landmark recall, and visual details.\n- Adds full-width image panels, compact photo captions, clearer typography, stronger choice boundaries, and matching reviewer colors in dark and light themes.\n- Refines answer folding, flashcard flips, and first-appearance transitions. Post effects respect reduced motion.\n- On mobile Daily, replaces the full header with the existing ARKhives symbol and a compact navigation trigger. Removes the routine footer line while keeping important recovery messages visible.\n- Moves mobile Tiko higher and makes him slightly smaller. Preserves the translucent fade, full supplied animation engine, sound repair, and desktop companion dimensions.\n- Preserves question wording, choices, answer keys, media mappings, explanations, notebooks, study progress, and FSRS. Daily remains ungraded.\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
