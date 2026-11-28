@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.21.7",
+  "version": "8.21.8",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.7/ARKhives_8.21.7_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.7",
-  "sha256": "04b6ede0e60115d9ab7c3dacddbc844bd66db3f966cab8fbb34e0e27a66b8e86",
-  "notes": "ARKhives 8.21.7\n\n- Keeps Tiko’s frame transparent in dark and light themes, including after a theme switch.\n- Fills question numbers from the current study session. ARKdaily uses a natural prompt without a misleading total; unfinished dialogue placeholders never appear.\n- Requires sustained, very fast scrolling for the dizzy reaction and spaces those reactions at least twenty seconds apart.\n- Preserves the supplied Tiko package, animations, sound, question banks, notebooks, and study progress.\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.8/ARKhives_8.21.8_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.8",
+  "sha256": "6f33eb3379fbda90512527ad94aead7c2f9432cfe963f9b0769e6d25e72a5721",
+  "notes": "ARKhives 8.21.8\n\n- Keeps Tiko's sound on through a shared audio session, unlocked by normal app taps and reused when returning to Daily. Restores interrupted audio when the app returns to the foreground or receives another tap.\n- Preserves all 68 supplied sounds, three sound styles, and 50 animations. Imported bot code remains inside its isolated frame.\n- Makes Tiko slightly smaller and higher, keeping the translucent fade and giving Daily posts more room.\n- Adds reviewer-colored post accents, clearer content labels, smoother answer reveals and flashcard flips, and a brief correct-answer celebration. Respects reduced motion for post effects.\n- Keeps Tiko visible when switching between wide and narrow layouts or moving between Daily and Study. Workspace changes reuse the unlocked sound session.\n- Preserves question banks, all saved explanations, notes, progress, and scheduling. Daily stays ungraded.\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
