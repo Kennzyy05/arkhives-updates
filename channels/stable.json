@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.21.9",
+  "version": "8.21.10",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.9/ARKhives_8.21.9_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.9",
-  "sha256": "6525d7a8abd29f4d8f6a5ffb1aa4a4953dcac424f61a082d69d9b9b119102cfc",
-  "notes": "ARKhives 8.21.9\n\n- Gives Daily six coordinated card presentations: image-led questions, text challenges, facts, architect dictums, landmark recall, and visual details.\n- Adds full-width image panels, compact photo captions, clearer typography, stronger choice boundaries, and matching reviewer colors in dark and light themes.\n- Refines answer folding, flashcard flips, and first-appearance transitions. Post effects respect reduced motion.\n- On mobile Daily, replaces the full header with the existing ARKhives symbol and a compact navigation trigger. Removes the routine footer line while keeping important recovery messages visible.\n- Moves mobile Tiko higher and makes him slightly smaller. Preserves the translucent fade, full supplied animation engine, sound repair, and desktop companion dimensions.\n- Preserves question wording, choices, answer keys, media mappings, explanations, notebooks, study progress, and FSRS. Daily remains ungraded.\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.10/ARKhives_8.21.10_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.10",
+  "sha256": "06df13856b6f57eaa535c12712b5253ee1a79778ddb6b906818dc9a1bf33c60a",
+  "notes": "ARKhives 8.21.10\n\n- Adds an optional Local / YouTube selector to desktop video lessons. Keeps the original local media and defaults to Local.\n- Supports YouTube timestamps, linked selections and chapter navigation within the current lesson. Use matching local and online recordings for the same notebook links.\n- Separates online playback from local watch history and keeps local frame capture intact. Online frame export is unavailable through the YouTube player API.\n- Reports unavailable, private, embedding-blocked and timed-out online players with Local always available. The supplied test video returned YouTube error 150 when signed out; invited-account playback remains unverified.\n- Retains the 8.21.9 Daily redesign, question banks, progress and notebooks.\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
