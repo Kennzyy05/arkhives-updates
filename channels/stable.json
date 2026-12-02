@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.21.12",
+  "version": "8.22.0",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.12/ARKhives_8.21.12_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.12",
-  "sha256": "2f756a49ae03ec4d7884dd0657790df6de7068c41effde230da873c36c46f617",
-  "notes": "ARKhives 8.21.12\n\n- Attaches the visible Player button after the lesson workspace finishes building its header, preventing it from disappearing during layout setup.\n- Keeps the Local / YouTube dialog accessible by keyboard and integrates modal focus with the notebook editor.\n- Preserves local recordings, notes, progress and private-link isolation.\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.22.0/ARKhives_8.22.0_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.22.0",
+  "sha256": "08817b173c3b46700a900ad7c9cad13a28c3e3a4c85e3bdc650de35aa971a3b8",
+  "notes": "ARKhives 8.22.0 — Hybrid lesson sources\n\n- Save a YouTube counterpart once, then switch between Local and Online at the same playback position with the playing state, speed and volume retained where supported.\n- Keep one lesson identity for notes, timestamp links, chapters, bookmarks and watch progress. Duration mismatches block online progress and shared timestamp actions until the correct complete recording is linked.\n- Browse source availability and filter Local, YouTube or both. Refresh availability in one request, and import/export upload mappings in one checked batch.\n- Automatically try the saved counterpart when the local recording is unavailable. Removing a counterpart keeps the original recording and study references.\n- Open YouTube sign-in in ARKhives’ browser profile. Private recordings still require an owning or invited Google account and YouTube playback permission.\n- Preserve independent desktop/mobile presentation and the current shared learning engine.\n\nYouTube limitations: private playback requires a signed-in account test; it is not confirmed by signed-out checks. Frame capture remains available with local video. This update does not upload recordings or connect a channel for automatic discovery.",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
