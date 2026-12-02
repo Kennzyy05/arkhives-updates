@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.21.11",
+  "version": "8.21.12",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.11/ARKhives_8.21.11_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.11",
-  "sha256": "d60e2992067691bf56a44d7da389870506cdcc6a3c17c120b0a30d0e08d1dba0",
-  "notes": "ARKhives 8.21.11\n\n- Moves the lesson player selector out of the clipped video grid into a visible Player: Local button beside Video / Document.\n- Opens Local / YouTube selection and the private URL input in an accessible dialog with Escape and focus restoration.\n- Retains local recordings, notes, progress and private-link isolation.\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.21.12/ARKhives_8.21.12_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.21.12",
+  "sha256": "2f756a49ae03ec4d7884dd0657790df6de7068c41effde230da873c36c46f617",
+  "notes": "ARKhives 8.21.12\n\n- Attaches the visible Player button after the lesson workspace finishes building its header, preventing it from disappearing during layout setup.\n- Keeps the Local / YouTube dialog accessible by keyboard and integrates modal focus with the notebook editor.\n- Preserves local recordings, notes, progress and private-link isolation.\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
