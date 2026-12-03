@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.22.1",
+  "version": "8.23.0",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.22.1/ARKhives_8.22.1_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.22.1",
-  "sha256": "548d6de34ede81b92d8142c1bf1e0ea9b9bc9319ffceed49d14db68cb6fc1de0",
-  "notes": "ARKhives 8.22.1 — Direct YouTube lesson access and recovery\n\n- Open the exact saved YouTube lesson at the current timestamp in ARKhives’ browser profile, rather than its home page. The native endpoint validates the saved counterpart against the signed-in ARKhives account.\n- Retry the embedded recording after returning from the YouTube window. Keep the last valid playback position and show clear recovery controls outside the video.\n- Prevent a delayed timeline response from marking a player ready after YouTube has already rejected access.\n- Match an imported YouTube metadata catalog to local lessons by a unique normalized title and recording duration. Hold missing or duplicate matches, preserve existing different counterparts, and save accepted batches atomically.\n- Keep all original files, notes, chapters, bookmarks, course organization and study scheduling.\n\nPrivate playback still requires the owning or invited Google account and YouTube/browser permission. The signed-out test is blocked; signed-in embedded playback is not yet verified. No videos were uploaded, no privacy settings were changed, and automatic private-channel discovery still requires an authorized channel connection.",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.23.0/ARKhives_8.23.0_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.23.0",
+  "sha256": "469e607f525637368847af3c8349f9d12e11f51d29ddb42b4cf34776cac2bdd3",
+  "notes": "Study Library milestone\r\n\r\nOne standalone Study Library and lesson workspace with the original ARKhives branding and a universal Back button. Course navigation and notebooks open in centered dialogs. A compact header replaces duplicate navigation bars.\r\n\r\nYouTube playback recovers its connection after a stale error. Local and YouTube share the same notebook, timestamps, linked passages, chapters and playback position. Online frame capture uses the matching local recording, or explicitly selected browser-tab capture when needed.\r\n\r\nThe divider defers expensive editor and online-player resizing until release. Motion respects reduced-motion preferences. Documents retain the same notebook, AI, recovery and capture tools, with page or section links and bookmarks.\r\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
