@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "stable",
   "available": true,
-  "version": "8.23.1",
+  "version": "8.24.0",
   "minimum_version": "8.4.0",
   "architecture": "amd64",
-  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.23.1/ARKhives_8.23.1_AMD64.arkenpatch",
-  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.23.1",
-  "sha256": "74ebb745716106ca00ab9c3a7437190f4f9efb0b9a490703099b54a370b01347",
-  "notes": "Study Library milestone\r\n\r\nOne standalone Study Library and lesson workspace with the original ARKhives branding and a universal Back button. Course navigation and notebooks open in centered dialogs. A compact header replaces duplicate navigation bars.\r\n\r\nYouTube playback recovers its connection after a stale error. Local and YouTube share the same notebook, timestamps, linked passages, chapters and playback position. Online frame capture uses the matching local recording, or explicitly selected browser-tab capture when needed.\r\n\r\nThe divider defers expensive editor and online-player resizing until release. Motion respects reduced-motion preferences. Documents retain the same notebook, AI, recovery and capture tools, with page or section links and bookmarks.\r\n\r\nPackaged desktop repair: registers the standalone Study Library stylesheet URL and verifies all workspace dependencies through the production HTTP routes, including trusted-device access.\r\n",
+  "patch_url": "https://github.com/Kennzyy05/arkhives-updates/releases/download/v8.24.0/ARKhives_8.24.0_AMD64.arkenpatch",
+  "release_page": "https://github.com/Kennzyy05/arkhives-updates/releases/tag/v8.24.0",
+  "sha256": "d4b9e0174711d2eef84121ac0af0ae6fb3f261f14642b9d37028c05a0473d1c1",
+  "notes": "# ARKhives 8.24.0 — Study workspace\r\n\r\n- Cleaner desktop library header with search, a nearby folder selector and Continue studying.\r\n- Searchable notebook browser with current-lesson and pinned filters, contextual notebook actions and compact editor settings.\r\n- Library and notebook folders: create, rename, move, drag and drop, multi-select, recoverable archive and guarded Undo. Original media paths and source links stay intact.\r\n- One divider handle, stable editor resizing and usable chapter panels in local and online playback.\r\n- Optional local speech recognition with a background queue, pause/resume, editable timed transcripts, subtitles and SRT export. One-time Windows 64-bit component download is approximately 280 MB; recording audio stays on the PC.\r\n- Shared transcript timing across matching local and YouTube playback, technical-term correction and editable chapter starting points.\r\n- Desktop and mobile retain the coordinated learning and sync engine. These desktop workspace tools do not change question banks, flashcard scheduling or study progress.\r\n",
   "engine_id": "3fb42f21e4ae60ee16be0c221466ac270c21a73eb54efb6b9480511d1d340edb",
   "progress_protocol": 1
 }
